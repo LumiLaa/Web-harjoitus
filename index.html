@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" href="RL.png" type="image/svg+xml">
+</head>
+<body>
+    <!-- Otsikko -->
+     <header class="header">
+        <div>
+     <h1>Rauman lukko</h1>
+     </div>
+     <div class="header-info">
+     <p class="esittely">Tietoa Rauman lukosta:</p>
+     <p class="esittely">Rauman lukko on suomalainen SM-liiga joukkoe, joka on voittanut mestaruuden kaksi kertaa.</p>
+     <p class="esittely">Hopea mitaleja löytyy kolme ja pronssi mitaleja kuusi.</p>
+     </div>
+     </header>
+
+     <nav class="nav">
+        <ul>
+        <li><a href="#">Etusivu</a></li>
+        <li><a href="#">Pelaajat</a></li>
+        <li><a href="#" class="active">Lippu kauppa</a></li>
+        </ul>
+     </nav>
+
+     <main class="main">
+     <h1>Rauman lukon pelaajat</h1>
+
+     <article class="hyökkääjä-article">
+    <h2>Hyökkääjät</h2> 
+    <section class="pelaajat">
+    Leo Tuuva 6 <br>
+    Alex Beaucage 16 <br> 
+    Heikki Liedes 18 <br>
+    Daniil Trakht 23 <br>
+    Jami Krannila 24 <br>
+    Antti Saarela 25 <br>
+    Aapo Vanninen 29 <br>
+    Topias Haapanen 47 <br>
+    Henri Ikonen 48 <br>
+    Jasu Mensonen 57 <br>
+    Santeri Virtanen 75 <br>
+    Aleksi Saarela 87 <br>
+    Lenni Hämäläinen 90 <br>
+    Felix Robert 91 <br>
+    Mikael Ruohomaa 93
+    </section>
+    </article>
+
+    <article class="puolustaja-article">
+    <h2>Puolustajat</h2>
+    <section class="pelaajat">
+    Jakob Stenqvist 9 <br>
+    Jirko Tukiainen 15 <br>
+    Jakub Floris 19 <br>
+    Peetro Seppälä 27 <br>
+    Nuutti Viitasalo 34 <br>
+    Arttu Välilä 43 <br>
+    Anton Olsson 56 <br>
+    Chris Harpur 96 
+    </section>
+    </article>
+
+    <article class="maalivahti-article">
+    <h2>Maalivahdit</h2>
+    <section class="pelaajat">
+    Daniel Salonen 30 <br>
+    Antti Raanta 32
+    </section>
+    </article>
+    </main>
+
+    <section class="carousel-section">
+        <h3>Kuvia pelaajista</h3>
+        <p class="kuva">Kuvia voi skrollata</p>
+        <div class="carousel">
+          <figure class="carousel-item" id="slide1">
+            <img src="jami.png" alt="pelaaja1">
+            <figcaption class="kuva">Jami Krannila 24</figcaption>
+          </figure>
+          <figure class="carousel-item" id="slide2">
+            <img src="nuutti.png" alt="pelaaja2">
+            <figcaption class="kuva">Nuutti Viitasalo 34</figcaption>
+          </figure>
+          <figure class="carousel-item" id="slide3">
+            <img src="daniel.png" alt="pelaaja3">
+            <figcaption class="kuva">Daniel Salonen 30</figcaption>
+          </figure>
+        </div>
+        <nav class="carousel-nav">
+            <a href="#slide1">1</a>
+            <a href="slide2">2</a>
+            <a href="slide3">3</a>
+        </nav>
+     </section>
+
+     <aside class="sidebar">
+
+      <h3>Top 3 pelaajat</h3>
+      <table class="pelaajataulukko">
+        <thead>
+          <tr>
+            <th>Pelaaja</th>
+            <th>Maalit</th>
+            <th>Syötöt</th>
+            <th>Pisteet</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>A. Beaucage</td>
+            <td>7</td>
+            <td>9</td>
+            <td><strong>16</strong></td>
+          </tr>
+          <tr>
+            <td>F. Robert</td>
+            <td>8</td>
+            <td>7</td>
+            <td><strong>15</strong></td>
+          </tr>
+          <tr>
+            <td>A. Saarela</td>
+            <td>4</td>
+            <td>10</td>
+            <td><strong>14</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+    <h3>Tulevia otteluita</h3> <br>
+    <ul>
+    <li><a href="#">Lukko-Jyp 9.9</a></li> <br>
+    <li><a href="#">Lukko-Sport 17.9</a></li> <br>
+    <li><a href="#">Hifk-Lukko 19.9</a></li> <br>
+    <li><a href="#">Hpk-Lukko 22.9</a></li> <br>
+    <li><a href="#">Lukko-Tappara 24.9</a></li> <br>
+    <li><a href="#">Kalpa-Lukko 26.9</a></li> <br>
+    </ul>
+    </aside>
+
+   <h3>Veikkaa seuraavan ottelun tulos</h3>
+   <form class="lukko-lomake" action="#" method="post">
+    <label for="ottelu">Valitse ottelu:</label>
+    <select name="ottelu" id="ottelu">
+      <option value="lukko-jyp">Lukko-Jyp (9.9.)</option>
+      <option value="lukko-sport">Lukko-Sport (17.9.)</option>
+      <option value="hifk-lukko">Hifk-Lukko (19.9.)</option>
+    </select>
+
+    <div class="tulos-rivi">
+      <div>
+        <label for="koti">Koti:</label>
+        <input type="number" id="koti" name="koti" min="0" max="20">
+      </div>
+      <div>
+        <label for="vieras">Vieras:</label>
+        <input type="number" id="vieras" name="vieras" min="0" max="20">
+      </div>
+    </div>
+
+    <label for="nimimerkki">Nimimerkki:</label>
+    <input type="text" id="nimimerkki" name="nimimerkki" placeholder="Sinikeltainen" required>
+
+    <button type="submit">Lähetä veikkaus</button>
+   </form>
+
+<!-- Linkki koko Lukon otteluohjelmaan -->
+    <p class="ottelu">Rauman lukon koko kauden otteluohjelma:</p>
+ <a href="https://www.raumanlukko.fi/otteluohjelma" target="_blank">Rauman lukon otteluohjelma</a>
+
+
+
+     <p class="linkki">Kuvaa kiekosta</p>
+    
+        <video width="600" height="400" controls autoplay muted loop>
+    <source src="kiekko.mp4" type="video/mp4">
+</video>
+
+
+     
+
+     <section class="yhteystiedot">
+            <h3>Yhteystiedot</h3>
+            <p>Raumakatu 10</p>
+            <p>12335 Rauma</p>
+            <p>raumalukko@rauma.fi</p>
+            <p><a href="tel:+358123456">Soita +358123456</a></p>
+        </section>
+</body>
+</html>
